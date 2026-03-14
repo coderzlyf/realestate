@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>360 Exterior Viewer</title>
+
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        font-family: sans-serif;
+      }
+
+      canvas {
+        background: #000;
+        cursor: grab;
+        max-width: 100%;
+      }
+
+      .controls {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+      }
+
+      button {
+        padding: 8px 14px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .tooltip {
+        position: absolute;
+        background: rgba(0, 0, 0, 0.85);
+        color: white;
+        padding: 8px;
+        font-size: 12px;
+        border-radius: 6px;
+        display: none;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="viewer" width="900" height="500"></canvas>
+
+    <div class="controls">
+      <button id="left">⬅</button>
+      <button id="right">➡</button>
+      <button id="zoomIn">Zoom +</button>
+      <button id="zoomOut">Zoom -</button>
+      <button id="toggle">Day/Night</button>
+    </div>
+
+    <div id="tooltip" class="tooltip"></div>
+
+    <script>
+      const canvas = document.getElementById("viewer");
+      const ctx = canvas.getContext("2d");
+      const tooltip = document.getElementById("tooltip");
+
+      const totalFrames = 120;
+      let frame = 0;
+      let zoom = 1;
+      let mode = "day";
+
+      let isDragging = false;
+      let startX = 0;
+
+      const dayImages = [];
+      const nightImages = [];
+
+      let apartments = [];
+      let hoveredApartment = null;
+
+      // GRID POSITION (adjust these to align with building)
+      const grid = { startX: 415, startY: 280, cellWidth: 17, cellHeight: 8 };
+
+      /* LOAD JSON */
+      async function loadApartments() {
+        const res = await fetch("data.json");
+        const json = await res.json();
+
+        apartments = [];
+
+        json.forEach((building) => {
+          building.apartments.forEach((apt) => {
+            const unit = parseInt(apt.name.slice(-2)); // last 2 digits
+
+            if (unit <= 4) {
+              apartments.push({
+                name: apt.name,
+                floor: apt.floor,
+                area: apt.area,
+                type: apt.additionalElements?.type || "",
+                status: apt.status,
+                targetRoom: apt.targetRoom || "living1", // default interior
+              });
+            }
+          });
+        });
+      }
+
+      /* PRELOAD IMAGES */
+      function preloadImages(folder, arr) {
+        return new Promise((resolve) => {
+          let loaded = 0;
+          for (let i = 0; i < totalFrames; i++) {
+            const img = new Image();
+            img.src = `${folder}/${i}.avif`;
+            img.onload = () => {
+              loaded++;
+              if (loaded === totalFrames) resolve();
+            };
+            arr.push(img);
+          }
+        });
+      }
+
+      /* DRAW IMAGE */
+      function draw() {
+        const img = mode === "day" ? dayImages[frame] : nightImages[frame];
+        if (!img) return;
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        const w = canvas.width * zoom;
+        const h = canvas.height * zoom;
+
+        const x = (canvas.width - w) / 2;
+        const y = (canvas.height - h) / 2;
+
+        ctx.drawImage(img, x, y, w, h);
+
+        drawGrid();
+      }
+
+      /* DRAW GRID */
+      function drawGrid() {
+        ctx.save();
+
+        apartments.forEach((apt) => {
+          const col = parseInt(apt.name.slice(-2)) - 1;
+          const totalFloors = 10; // adjust to your building
+          const row = totalFloors - apt.floor;
+
+          const x = grid.startX + col * grid.cellWidth;
+          const y = grid.startY + row * grid.cellHeight;
+
+          ctx.strokeStyle = "lime";
+          ctx.lineWidth = 1;
+          ctx.strokeRect(x, y, grid.cellWidth, grid.cellHeight);
+
+          if (hoveredApartment === apt) {
+            ctx.fillStyle = "rgba(0,255,0,0.35)";
+            ctx.fillRect(x, y, grid.cellWidth, grid.cellHeight);
+          }
+        });
+
+        ctx.restore();
+      }
+
+      /* ROTATION */
+      function updateFrame(delta) {
+        frame += delta;
+        if (frame < 0) frame = totalFrames - 1;
+        if (frame >= totalFrames) frame = 0;
+        draw();
+      }
+
+      canvas.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        startX = e.clientX;
+      });
+
+      window.addEventListener("mouseup", () => (isDragging = false));
+
+      window.addEventListener("mousemove", (e) => {
+        if (isDragging) {
+          const diff = e.clientX - startX;
+          if (Math.abs(diff) > 5) {
+            updateFrame(diff > 0 ? -1 : 1);
+            startX = e.clientX;
+          }
+        }
+        handleHover(e);
+      });
+
+      /* HOVER */
+      function handleHover(e) {
+        const rect = canvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+
+        hoveredApartment = null;
+
+        apartments.forEach((apt) => {
+          const col = parseInt(apt.name.slice(-2)) - 1;
+          const totalFloors = 10;
+          const row = totalFloors - apt.floor;
+
+          const x = grid.startX + col * grid.cellWidth;
+          const y = grid.startY + row * grid.cellHeight;
+
+          if (
+            mx >= x &&
+            mx <= x + grid.cellWidth &&
+            my >= y &&
+            my <= y + grid.cellHeight
+          ) {
+            hoveredApartment = apt;
+
+            tooltip.style.display = "block";
+            tooltip.style.left = e.clientX + 10 + "px";
+            tooltip.style.top = e.clientY + 10 + "px";
+
+            tooltip.innerHTML = `
+<b>Apartment ${apt.name}</b><br>
+Floor: ${apt.floor}<br>
+Area: ${apt.area} sqm<br>
+Type: ${apt.type}
+`;
+          }
+        });
+
+        if (!hoveredApartment) tooltip.style.display = "none";
+        draw();
+      }
+
+      /* CLICK GRID TO INTERIOR */
+      canvas.addEventListener("click", () => {
+        if (!hoveredApartment) return;
+        const room = hoveredApartment.targetRoom;
+        if (room) {
+          window.location.href = `interior.html?room=${room}`;
+        }
+      });
+
+      /* ZOOM IMAGE ONLY */
+      canvas.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        zoom += e.deltaY * -0.001;
+        zoom = Math.max(1, Math.min(3, zoom));
+        draw();
+      });
+
+      /* BUTTONS */
+      document.getElementById("left").onclick = () => updateFrame(-1);
+      document.getElementById("right").onclick = () => updateFrame(1);
+      document.getElementById("zoomIn").onclick = () => {
+        zoom = Math.min(zoom + 0.2, 3);
+        draw();
+      };
+      document.getElementById("zoomOut").onclick = () => {
+        zoom = Math.max(zoom - 0.2, 1);
+        draw();
+      };
+      document.getElementById("toggle").onclick = () => {
+        mode = mode === "day" ? "night" : "day";
+        draw();
+      };
+
+      /* INIT */
+      async function init() {
+        await loadApartments();
+        await preloadImages("day", dayImages);
+        await preloadImages("night", nightImages);
+        draw();
+      }
+
+      init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,3645 @@
+[
+    {
+        "number": "A",
+        "apartments": [
+            {
+                "id": 10360361,
+                "name": "301",
+                "mappingName": "301",
+                "buildingNumber": null,
+                "area": "80.62",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360362,
+                "name": "302",
+                "mappingName": "302",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360363,
+                "name": "303",
+                "mappingName": "303",
+                "buildingNumber": null,
+                "area": "78.88",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360364,
+                "name": "304",
+                "mappingName": "304",
+                "buildingNumber": null,
+                "area": "130.27",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360365,
+                "name": "305",
+                "mappingName": "305",
+                "buildingNumber": null,
+                "area": "84.80",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360366,
+                "name": "306",
+                "mappingName": "306",
+                "buildingNumber": null,
+                "area": "160.22",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360367,
+                "name": "307",
+                "mappingName": "307",
+                "buildingNumber": null,
+                "area": "78.91",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360368,
+                "name": "308",
+                "mappingName": "308",
+                "buildingNumber": null,
+                "area": "78.12",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360369,
+                "name": "309",
+                "mappingName": "309",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 3,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360370,
+                "name": "401",
+                "mappingName": "401",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360371,
+                "name": "402",
+                "mappingName": "402",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360372,
+                "name": "403",
+                "mappingName": "403",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360373,
+                "name": "404",
+                "mappingName": "404",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360374,
+                "name": "405",
+                "mappingName": "405",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360375,
+                "name": "406",
+                "mappingName": "406",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360376,
+                "name": "407",
+                "mappingName": "407",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360377,
+                "name": "408",
+                "mappingName": "408",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360378,
+                "name": "409",
+                "mappingName": "409",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 4,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360379,
+                "name": "501",
+                "mappingName": "501",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360380,
+                "name": "502",
+                "mappingName": "502",
+                "buildingNumber": null,
+                "area": "74.63",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360381,
+                "name": "503",
+                "mappingName": "503",
+                "buildingNumber": null,
+                "area": "75.65",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360382,
+                "name": "504",
+                "mappingName": "504",
+                "buildingNumber": null,
+                "area": "124.97",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360383,
+                "name": "505",
+                "mappingName": "505",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360384,
+                "name": "506",
+                "mappingName": "506",
+                "buildingNumber": null,
+                "area": "152.25",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360385,
+                "name": "507",
+                "mappingName": "507",
+                "buildingNumber": null,
+                "area": "75.65",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360386,
+                "name": "508",
+                "mappingName": "508",
+                "buildingNumber": null,
+                "area": "78.12",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360387,
+                "name": "509",
+                "mappingName": "509",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 5,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360388,
+                "name": "601",
+                "mappingName": "601",
+                "buildingNumber": null,
+                "area": "80.60",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360389,
+                "name": "602",
+                "mappingName": "602",
+                "buildingNumber": null,
+                "area": "74.63",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360390,
+                "name": "603",
+                "mappingName": "603",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360391,
+                "name": "604",
+                "mappingName": "604",
+                "buildingNumber": null,
+                "area": "124.96",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360392,
+                "name": "605",
+                "mappingName": "605",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360393,
+                "name": "606",
+                "mappingName": "606",
+                "buildingNumber": null,
+                "area": "152.26",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360394,
+                "name": "607",
+                "mappingName": "607",
+                "buildingNumber": null,
+                "area": "75.66",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360395,
+                "name": "608",
+                "mappingName": "608",
+                "buildingNumber": null,
+                "area": "78.13",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360396,
+                "name": "609",
+                "mappingName": "609",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 6,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360397,
+                "name": "701",
+                "mappingName": "701",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360398,
+                "name": "702",
+                "mappingName": "702",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360399,
+                "name": "703",
+                "mappingName": "703",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360400,
+                "name": "704",
+                "mappingName": "704",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360401,
+                "name": "705",
+                "mappingName": "705",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360402,
+                "name": "706",
+                "mappingName": "706",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360403,
+                "name": "707",
+                "mappingName": "707",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360404,
+                "name": "708",
+                "mappingName": "708",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360405,
+                "name": "709",
+                "mappingName": "709",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 7,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360406,
+                "name": "801",
+                "mappingName": "801",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360407,
+                "name": "802",
+                "mappingName": "802",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360408,
+                "name": "803",
+                "mappingName": "803",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360409,
+                "name": "804",
+                "mappingName": "804",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360410,
+                "name": "805",
+                "mappingName": "805",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360411,
+                "name": "806",
+                "mappingName": "806",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360412,
+                "name": "807",
+                "mappingName": "807",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360413,
+                "name": "808",
+                "mappingName": "808",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360414,
+                "name": "809",
+                "mappingName": "809",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 8,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360415,
+                "name": "901",
+                "mappingName": "901",
+                "buildingNumber": null,
+                "area": "203.56",
+                "floor": 9,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360416,
+                "name": "902",
+                "mappingName": "902",
+                "buildingNumber": null,
+                "area": "199.11",
+                "floor": 9,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360417,
+                "name": "1001",
+                "mappingName": "1001",
+                "buildingNumber": null,
+                "area": "282.33",
+                "floor": 10,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360418,
+                "name": "1002",
+                "mappingName": "1002",
+                "buildingNumber": null,
+                "area": "289.19",
+                "floor": 10,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360419,
+                "name": "1003",
+                "mappingName": "1003",
+                "buildingNumber": null,
+                "area": "255.06",
+                "floor": 10,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360420,
+                "name": "1101",
+                "mappingName": "1101",
+                "buildingNumber": null,
+                "area": "80.62",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360421,
+                "name": "1102",
+                "mappingName": "1102",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360422,
+                "name": "1103",
+                "mappingName": "1103",
+                "buildingNumber": null,
+                "area": "78.88",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360423,
+                "name": "1104",
+                "mappingName": "1104",
+                "buildingNumber": null,
+                "area": "130.27",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360424,
+                "name": "1105",
+                "mappingName": "1105",
+                "buildingNumber": null,
+                "area": "84.80",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360425,
+                "name": "1106",
+                "mappingName": "1106",
+                "buildingNumber": null,
+                "area": "160.22",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360426,
+                "name": "1107",
+                "mappingName": "1107",
+                "buildingNumber": null,
+                "area": "78.91",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360427,
+                "name": "1108",
+                "mappingName": "1108",
+                "buildingNumber": null,
+                "area": "78.12",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360428,
+                "name": "1109",
+                "mappingName": "1109",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 11,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360429,
+                "name": "1201",
+                "mappingName": "1201",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360430,
+                "name": "1202",
+                "mappingName": "1202",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360431,
+                "name": "1203",
+                "mappingName": "1203",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360432,
+                "name": "1204",
+                "mappingName": "1204",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360433,
+                "name": "1205",
+                "mappingName": "1205",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360434,
+                "name": "1206",
+                "mappingName": "1206",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360435,
+                "name": "1207",
+                "mappingName": "1207",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360436,
+                "name": "1208",
+                "mappingName": "1208",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360437,
+                "name": "1209",
+                "mappingName": "1209",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 12,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360438,
+                "name": "1301",
+                "mappingName": "1301",
+                "buildingNumber": null,
+                "area": "80.60",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360439,
+                "name": "1302",
+                "mappingName": "1302",
+                "buildingNumber": null,
+                "area": "74.63",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360440,
+                "name": "1303",
+                "mappingName": "1303",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360441,
+                "name": "1304",
+                "mappingName": "1304",
+                "buildingNumber": null,
+                "area": "124.96",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360442,
+                "name": "1305",
+                "mappingName": "1305",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360443,
+                "name": "1306",
+                "mappingName": "1306",
+                "buildingNumber": null,
+                "area": "152.26",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360444,
+                "name": "1307",
+                "mappingName": "1307",
+                "buildingNumber": null,
+                "area": "75.66",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360445,
+                "name": "1308",
+                "mappingName": "1308",
+                "buildingNumber": null,
+                "area": "78.13",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360446,
+                "name": "1309",
+                "mappingName": "1309",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 13,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360447,
+                "name": "1401",
+                "mappingName": "1401",
+                "buildingNumber": null,
+                "area": "80.60",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360448,
+                "name": "1402",
+                "mappingName": "1402",
+                "buildingNumber": null,
+                "area": "74.63",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360449,
+                "name": "1403",
+                "mappingName": "1403",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360450,
+                "name": "1404",
+                "mappingName": "1404",
+                "buildingNumber": null,
+                "area": "124.96",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360451,
+                "name": "1405",
+                "mappingName": "1405",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360452,
+                "name": "1406",
+                "mappingName": "1406",
+                "buildingNumber": null,
+                "area": "152.26",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360453,
+                "name": "1407",
+                "mappingName": "1407",
+                "buildingNumber": null,
+                "area": "75.66",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360454,
+                "name": "1408",
+                "mappingName": "1408",
+                "buildingNumber": null,
+                "area": "78.13",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360455,
+                "name": "1409",
+                "mappingName": "1409",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 14,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360456,
+                "name": "1501",
+                "mappingName": "1501",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360457,
+                "name": "1502",
+                "mappingName": "1502",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360458,
+                "name": "1503",
+                "mappingName": "1503",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360459,
+                "name": "1504",
+                "mappingName": "1504",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360460,
+                "name": "1505",
+                "mappingName": "1505",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360461,
+                "name": "1506",
+                "mappingName": "1506",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360462,
+                "name": "1507",
+                "mappingName": "1507",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360463,
+                "name": "1508",
+                "mappingName": "1508",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360464,
+                "name": "1509",
+                "mappingName": "1509",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 15,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360465,
+                "name": "1601",
+                "mappingName": "1601",
+                "buildingNumber": null,
+                "area": "80.61",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360466,
+                "name": "1602",
+                "mappingName": "1602",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360467,
+                "name": "1603",
+                "mappingName": "1603",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360468,
+                "name": "1604",
+                "mappingName": "1604",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360469,
+                "name": "1605",
+                "mappingName": "1605",
+                "buildingNumber": null,
+                "area": "81.11",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360470,
+                "name": "1606",
+                "mappingName": "1606",
+                "buildingNumber": null,
+                "area": "154.64",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360471,
+                "name": "1607",
+                "mappingName": "1607",
+                "buildingNumber": null,
+                "area": "75.38",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360472,
+                "name": "1608",
+                "mappingName": "1608",
+                "buildingNumber": null,
+                "area": "75.37",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360473,
+                "name": "1609",
+                "mappingName": "1609",
+                "buildingNumber": null,
+                "area": "127.94",
+                "floor": 16,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360474,
+                "name": "1701",
+                "mappingName": "1701",
+                "buildingNumber": null,
+                "area": "249.86",
+                "floor": 17,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360475,
+                "name": "1702",
+                "mappingName": "1702",
+                "buildingNumber": null,
+                "area": "249.28",
+                "floor": 17,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360476,
+                "name": "1801",
+                "mappingName": "1801",
+                "buildingNumber": null,
+                "area": "282.35",
+                "floor": 18,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360477,
+                "name": "1802",
+                "mappingName": "1802",
+                "buildingNumber": null,
+                "area": "289.20",
+                "floor": 18,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360478,
+                "name": "1803",
+                "mappingName": "1803",
+                "buildingNumber": null,
+                "area": "255.06",
+                "floor": 18,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360479,
+                "name": "1901",
+                "mappingName": "1901",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360480,
+                "name": "1902",
+                "mappingName": "1902",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360481,
+                "name": "1903",
+                "mappingName": "1903",
+                "buildingNumber": null,
+                "area": "78.88",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360482,
+                "name": "1904",
+                "mappingName": "1904",
+                "buildingNumber": null,
+                "area": "130.27",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360483,
+                "name": "1905",
+                "mappingName": "1905",
+                "buildingNumber": null,
+                "area": "84.80",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360484,
+                "name": "1906",
+                "mappingName": "1906",
+                "buildingNumber": null,
+                "area": "198.70",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360485,
+                "name": "1907",
+                "mappingName": "1907",
+                "buildingNumber": null,
+                "area": "118.38",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360486,
+                "name": "1908",
+                "mappingName": "1908",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 19,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360487,
+                "name": "2001",
+                "mappingName": "2001",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360488,
+                "name": "2002",
+                "mappingName": "2002",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360489,
+                "name": "2003",
+                "mappingName": "2003",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360490,
+                "name": "2004",
+                "mappingName": "2004",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360491,
+                "name": "2005",
+                "mappingName": "2005",
+                "buildingNumber": null,
+                "area": "81.10",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360492,
+                "name": "2006",
+                "mappingName": "2006",
+                "buildingNumber": null,
+                "area": "192.81",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360493,
+                "name": "2007",
+                "mappingName": "2007",
+                "buildingNumber": null,
+                "area": "112.31",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360494,
+                "name": "2008",
+                "mappingName": "2008",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 20,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360495,
+                "name": "2101",
+                "mappingName": "2101",
+                "buildingNumber": null,
+                "area": "80.74",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360496,
+                "name": "2102",
+                "mappingName": "2102",
+                "buildingNumber": null,
+                "area": "74.64",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360497,
+                "name": "2103",
+                "mappingName": "2103",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360498,
+                "name": "2104",
+                "mappingName": "2104",
+                "buildingNumber": null,
+                "area": "124.97",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360499,
+                "name": "2105",
+                "mappingName": "2105",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360500,
+                "name": "2106",
+                "mappingName": "2106",
+                "buildingNumber": null,
+                "area": "187.48",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360501,
+                "name": "2107",
+                "mappingName": "2107",
+                "buildingNumber": null,
+                "area": "118.28",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360502,
+                "name": "2108",
+                "mappingName": "2108",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 21,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360503,
+                "name": "2201",
+                "mappingName": "2201",
+                "buildingNumber": null,
+                "area": "80.74",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360504,
+                "name": "2202",
+                "mappingName": "2202",
+                "buildingNumber": null,
+                "area": "74.64",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360505,
+                "name": "2203",
+                "mappingName": "2203",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360506,
+                "name": "2204",
+                "mappingName": "2204",
+                "buildingNumber": null,
+                "area": "124.97",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360507,
+                "name": "2205",
+                "mappingName": "2205",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360508,
+                "name": "2206",
+                "mappingName": "2206",
+                "buildingNumber": null,
+                "area": "187.48",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360509,
+                "name": "2207",
+                "mappingName": "2207",
+                "buildingNumber": null,
+                "area": "118.28",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360510,
+                "name": "2208",
+                "mappingName": "2208",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 22,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360511,
+                "name": "2301",
+                "mappingName": "2301",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360512,
+                "name": "2302",
+                "mappingName": "2302",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360513,
+                "name": "2303",
+                "mappingName": "2303",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360514,
+                "name": "2304",
+                "mappingName": "2304",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360515,
+                "name": "2305",
+                "mappingName": "2305",
+                "buildingNumber": null,
+                "area": "81.10",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360516,
+                "name": "2306",
+                "mappingName": "2306",
+                "buildingNumber": null,
+                "area": "192.81",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360517,
+                "name": "2307",
+                "mappingName": "2307",
+                "buildingNumber": null,
+                "area": "112.31",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360518,
+                "name": "2308",
+                "mappingName": "2308",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 23,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360519,
+                "name": "2401",
+                "mappingName": "2401",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360520,
+                "name": "2402",
+                "mappingName": "2402",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360521,
+                "name": "2403",
+                "mappingName": "2403",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360522,
+                "name": "2404",
+                "mappingName": "2404",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360523,
+                "name": "2405",
+                "mappingName": "2405",
+                "buildingNumber": null,
+                "area": "81.10",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360524,
+                "name": "2406",
+                "mappingName": "2406",
+                "buildingNumber": null,
+                "area": "192.81",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360525,
+                "name": "2407",
+                "mappingName": "2407",
+                "buildingNumber": null,
+                "area": "112.31",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360526,
+                "name": "2408",
+                "mappingName": "2408",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 24,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360527,
+                "name": "2501",
+                "mappingName": "2501",
+                "buildingNumber": null,
+                "area": "319.60",
+                "floor": 25,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360528,
+                "name": "2502",
+                "mappingName": "2502",
+                "buildingNumber": null,
+                "area": "245.68",
+                "floor": 25,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - PENTHOUSE - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360529,
+                "name": "2503",
+                "mappingName": "2503",
+                "buildingNumber": null,
+                "area": "335.78",
+                "floor": 25,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360530,
+                "name": "2601",
+                "mappingName": "2601",
+                "buildingNumber": null,
+                "area": "282.35",
+                "floor": 26,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - E",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360531,
+                "name": "2602",
+                "mappingName": "2602",
+                "buildingNumber": null,
+                "area": "289.20",
+                "floor": 26,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360532,
+                "name": "2603",
+                "mappingName": "2603",
+                "buildingNumber": null,
+                "area": "255.06",
+                "floor": 26,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - PENTHOUSE - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360533,
+                "name": "2701",
+                "mappingName": "2701",
+                "buildingNumber": null,
+                "area": "80.74",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360534,
+                "name": "2702",
+                "mappingName": "2702",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360535,
+                "name": "2703",
+                "mappingName": "2703",
+                "buildingNumber": null,
+                "area": "78.88",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360536,
+                "name": "2704",
+                "mappingName": "2704",
+                "buildingNumber": null,
+                "area": "130.27",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360537,
+                "name": "2705",
+                "mappingName": "2705",
+                "buildingNumber": null,
+                "area": "84.80",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360538,
+                "name": "2706",
+                "mappingName": "2706",
+                "buildingNumber": null,
+                "area": "198.66",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360539,
+                "name": "2707",
+                "mappingName": "2707",
+                "buildingNumber": null,
+                "area": "118.33",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360540,
+                "name": "2708",
+                "mappingName": "2708",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 27,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360541,
+                "name": "2801",
+                "mappingName": "2801",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360542,
+                "name": "2802",
+                "mappingName": "2802",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360543,
+                "name": "2803",
+                "mappingName": "2803",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360544,
+                "name": "2804",
+                "mappingName": "2804",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360545,
+                "name": "2805",
+                "mappingName": "2805",
+                "buildingNumber": null,
+                "area": "81.10",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360546,
+                "name": "2806",
+                "mappingName": "2806",
+                "buildingNumber": null,
+                "area": "192.81",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360547,
+                "name": "2807",
+                "mappingName": "2807",
+                "buildingNumber": null,
+                "area": "112.31",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360548,
+                "name": "2808",
+                "mappingName": "2808",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 28,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360549,
+                "name": "2901",
+                "mappingName": "2901",
+                "buildingNumber": null,
+                "area": "80.74",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360550,
+                "name": "2902",
+                "mappingName": "2902",
+                "buildingNumber": null,
+                "area": "74.64",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360551,
+                "name": "2903",
+                "mappingName": "2903",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360552,
+                "name": "2904",
+                "mappingName": "2904",
+                "buildingNumber": null,
+                "area": "124.97",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360553,
+                "name": "2905",
+                "mappingName": "2905",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360554,
+                "name": "2906",
+                "mappingName": "2906",
+                "buildingNumber": null,
+                "area": "187.48",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360555,
+                "name": "2907",
+                "mappingName": "2907",
+                "buildingNumber": null,
+                "area": "118.28",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360556,
+                "name": "2908",
+                "mappingName": "2908",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 29,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360557,
+                "name": "3001",
+                "mappingName": "3001",
+                "buildingNumber": null,
+                "area": "80.74",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360558,
+                "name": "3002",
+                "mappingName": "3002",
+                "buildingNumber": null,
+                "area": "74.64",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360559,
+                "name": "3003",
+                "mappingName": "3003",
+                "buildingNumber": null,
+                "area": "75.64",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360560,
+                "name": "3004",
+                "mappingName": "3004",
+                "buildingNumber": null,
+                "area": "124.97",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360561,
+                "name": "3005",
+                "mappingName": "3005",
+                "buildingNumber": null,
+                "area": "84.14",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360562,
+                "name": "3006",
+                "mappingName": "3006",
+                "buildingNumber": null,
+                "area": "187.48",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360563,
+                "name": "3007",
+                "mappingName": "3007",
+                "buildingNumber": null,
+                "area": "118.28",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360564,
+                "name": "3008",
+                "mappingName": "3008",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 30,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360565,
+                "name": "3101",
+                "mappingName": "3101",
+                "buildingNumber": null,
+                "area": "80.73",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR -C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360566,
+                "name": "3102",
+                "mappingName": "3102",
+                "buildingNumber": null,
+                "area": "78.04",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360567,
+                "name": "3103",
+                "mappingName": "3103",
+                "buildingNumber": null,
+                "area": "75.62",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360568,
+                "name": "3104",
+                "mappingName": "3104",
+                "buildingNumber": null,
+                "area": "125.35",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360569,
+                "name": "3105",
+                "mappingName": "3105",
+                "buildingNumber": null,
+                "area": "81.10",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "1BR - D",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360570,
+                "name": "3106",
+                "mappingName": "3106",
+                "buildingNumber": null,
+                "area": "192.81",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "3BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360571,
+                "name": "3107",
+                "mappingName": "3107",
+                "buildingNumber": null,
+                "area": "112.31",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360572,
+                "name": "3108",
+                "mappingName": "3108",
+                "buildingNumber": null,
+                "area": "127.95",
+                "floor": 31,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "2BR - C",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360573,
+                "name": "3201",
+                "mappingName": "3201",
+                "buildingNumber": null,
+                "area": "754.41",
+                "floor": 32,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "5BR - PENTHOUSE - A",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            },
+            {
+                "id": 10360574,
+                "name": "3202",
+                "mappingName": "3202",
+                "buildingNumber": null,
+                "area": "751.42",
+                "floor": 32,
+                "rooms": 0,
+                "status": "available",
+                "additionalElements": {
+                    "type": "5BR - PENTHOUSE - B",
+                    "suiteSqft": "0.00",
+                    "balconySqm": "0.00",
+                    "totalAreaSqm": "0.00",
+                    "totalAreaSqft": "0.00"
+                }
+            }
+        ]
+    }
+]

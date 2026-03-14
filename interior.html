@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Interior 360 Viewer</title>
+
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #000;
+        font-family: sans-serif;
+      }
+
+      #viewer {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .marker {
+        position: absolute;
+        width: 32px;
+        height: 32px;
+        cursor: pointer;
+        transform: translate(-50%, -50%);
+      }
+
+      .marker img {
+        width: 100%;
+      }
+
+      #mapOverlay {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        width: 200px;
+        height: 200px;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      #minimap {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      #minimapMarkers div {
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        background: yellow;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+        z-index: 5;
+      }
+
+      #cameraDot {
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        background: red;
+        border-radius: 50%;
+        border: 2px solid yellow;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+      }
+
+      #cameraBeam {
+        position: absolute;
+        width: 4px;
+        height: 80px; /* adjust length of beam */
+        background: rgba(255, 255, 0, 0.3);
+        transform-origin: bottom center;
+        transform: translate(-50%, -50%) rotate(0deg);
+        border-radius: 2px;
+        z-index: 9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="viewer"></div>
+
+    <!-- markers -->
+    <div id="markers"></div>
+
+    <!-- floor map overlay -->
+    <div id="mapOverlay">
+      <img src="assets/interior/TopView_0.avif" id="minimap" />
+      <div id="minimapMarkers"></div>
+      <!-- container for markers -->
+      <div id="cameraBeam"></div>
+      <!-- the rotating beam -->
+      <div id="cameraDot"></div>
+      <!-- fixed dot on marker -->
+    </div>
+
+    <button
+      id="backExterior"
+      style="
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        padding: 8px 14px;
+        border: none;
+        border-radius: 6px;
+        background: rgba(0, 0, 0, 0.6);
+        color: white;
+        cursor: pointer;
+        z-index: 10;
+      "
+    >
+      ⬅ Back to Exterior
+    </button>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+
+    <script type="module">
+      let beamAngle = 0;
+
+      function updateCameraBeam() {
+        const beam = document.getElementById("cameraBeam");
+        const dot = document.getElementById("cameraDot");
+
+        // active marker
+        const activeMarker = minimapMarkers.find(
+          (m) => m.target === currentRoom
+        );
+        if (!activeMarker) return;
+
+        // Position dot and beam at marker
+        dot.style.left = activeMarker.x + "px";
+        dot.style.top = activeMarker.y + "px";
+        beam.style.left = activeMarker.x + "px";
+        beam.style.top = activeMarker.y + "px";
+
+        // Rotate beam 360° continuously
+        beamAngle = (beamAngle + 2) % 360; // speed 2 deg/frame
+        beam.style.transform = `translate(-50%, -50%) rotate(${beamAngle}deg)`;
+      }
+      const minimap = document.getElementById("minimap");
+      const cameraDot = document.getElementById("cameraDot");
+
+      // Example: Map markers (same as interior markers)
+      let minimapMarkers = [];
+
+      // Create minimap markers for the room
+      function createMinimapMarkers(markers, activeTarget) {
+        const container = document.getElementById("minimapMarkers");
+        container.innerHTML = "";
+        minimapMarkers = [];
+
+        markers.forEach((m) => {
+          const div = document.createElement("div");
+
+          const mapX = ((m.position.x + 50) / 100) * minimap.clientWidth;
+          const mapY = ((-m.position.z + 50) / 100) * minimap.clientHeight;
+
+          div.style.left = mapX + "px";
+          div.style.top = mapY + "px";
+
+          if (activeTarget === m.target) {
+            div.style.background = "lime";
+            div.style.boxShadow = "0 0 5px lime";
+          }
+
+          div.onclick = () => loadRoom(m.target);
+
+          container.appendChild(div);
+          minimapMarkers.push({ el: div, x: mapX, y: mapY, target: m.target });
+        });
+      }
+
+      // Update camera dot on minimap
+      function updateCameraDot(camera) {
+        if (!camera) return;
+
+        const beam = document.getElementById("cameraBeam");
+
+        // Camera yaw rotation in radians
+        const yaw = camera.rotation.y;
+
+        // Convert to degrees
+        const deg = THREE.MathUtils.radToDeg(yaw);
+
+        // Rotate the beam
+        beam.style.transform = `translate(-50%, -50%) rotate(${deg}deg)`;
+      }
+      document.getElementById("backExterior").onclick = () => {
+        // Optionally, pass info about the last room you were in
+        window.location.href = "exterior.html";
+      };
+      // Get room from URL
+      const params = new URLSearchParams(window.location.search);
+
+      import * as THREE from "three";
+      import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+      const viewer = document.getElementById("viewer");
+      const markerContainer = document.getElementById("markers");
+
+      /* PANORAMA IMAGES */
+
+      const rooms = {
+        living1: {
+          img: "assets/interior/Floor-0_MARKER_LivingRoom_0.avif",
+          camera: { x: 120, y: 80 },
+          markers: [
+            {
+              icon: "assets/interior/walking-icon.png",
+              target: "living2",
+              position: { x: 10, y: 0, z: -20 },
+            },
+            {
+              icon: "assets/interior/tree-icon.png",
+              target: "balcony",
+              position: { x: -15, y: 0, z: -10 },
+            },
+          ],
+        },
+
+        living2: {
+          img: "assets/interior/Floor-0_MARKER_LivingRoom_1.avif",
+          camera: { x: 140, y: 80 },
+          markers: [
+            {
+              icon: "assets/interior/walking-icon.png",
+              target: "hall",
+              position: { x: 20, y: 0, z: -10 },
+            },
+          ],
+        },
+
+        hall: {
+          img: "assets/interior/Floor-0_MARKER_Hall_0.avif",
+          camera: { x: 80, y: 140 },
+          markers: [
+            {
+              icon: "assets/interior/walking-icon.png",
+              target: "living1",
+              position: { x: -15, y: 0, z: -10 },
+            },
+          ],
+        },
+
+        balcony: {
+          img: "assets/interior/balcony.avif",
+          camera: { x: 170, y: 50 },
+          markers: [
+            {
+              icon: "assets/interior/walking-icon.png",
+              target: "living1",
+              position: { x: 10, y: 0, z: -10 },
+            },
+          ],
+        },
+      };
+
+      let currentRoom = "living1";
+
+      /* THREE JS SETUP */
+
+      const scene = new THREE.Scene();
+
+      const camera = new THREE.PerspectiveCamera(
+        75,
+        window.innerWidth / window.innerHeight,
+        1,
+        1100
+      );
+
+      camera.position.set(0, 0, 0.1);
+
+      const renderer = new THREE.WebGLRenderer();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+
+      viewer.appendChild(renderer.domElement);
+
+      /* CONTROLS */
+
+      const controls = new OrbitControls(camera, renderer.domElement);
+      controls.enableZoom = true;
+      controls.enablePan = false;
+      controls.rotateSpeed = -0.3;
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.05;
+      controls.rotateSpeed = -0.3;
+      controls.enablePan = false;
+      controls.minPolarAngle = Math.PI / 3;
+      controls.maxPolarAngle = Math.PI / 1.5;
+
+      /* SPHERE */
+
+      const geometry = new THREE.SphereGeometry(500, 60, 40);
+      geometry.scale(-1, 1, 1);
+
+      let material = new THREE.MeshBasicMaterial();
+      let sphere = new THREE.Mesh(geometry, material);
+
+      scene.add(sphere);
+
+      /* LOAD PANORAMA */
+
+      function loadRoom(name) {
+        currentRoom = name;
+        const room = rooms[name];
+
+        // Load panorama
+        const texture = new THREE.TextureLoader().load(room.img);
+        material.map = texture;
+        material.needsUpdate = true;
+
+        // Create 3D markers in panorama
+        createMarkers(room.markers);
+
+        // Create minimap markers with active marker
+        createMinimapMarkers(room.markers, currentRoom);
+      }
+
+      /* CREATE MARKERS */
+
+      function createMarkers(markers) {
+        markerContainer.innerHTML = "";
+
+        markers.forEach((m) => {
+          const div = document.createElement("div");
+          div.className = "marker";
+
+          const img = document.createElement("img");
+          img.src = m.icon;
+
+          div.appendChild(img);
+
+          div.onclick = () => {
+            loadRoom(m.target);
+          };
+
+          markerContainer.appendChild(div);
+
+          /* update marker position */
+
+          function update() {
+            const vector = new THREE.Vector3(
+              m.position.x,
+              m.position.y,
+              m.position.z
+            );
+            vector.project(camera);
+
+            const x = (vector.x * 0.5 + 0.5) * window.innerWidth;
+            const y = (-vector.y * 0.5 + 0.5) * window.innerHeight;
+
+            div.style.left = x + "px";
+            div.style.top = y + "px";
+
+            requestAnimationFrame(update);
+          }
+
+          update();
+        });
+      }
+
+      /* CAMERA MAP DOT */
+
+      // function updateCameraDot(pos) {
+      //   const dot = document.getElementById("cameraDot");
+
+      //   dot.style.left = pos.x + "px";
+      //   dot.style.top = pos.y + "px";
+      // }
+
+      /* RENDER LOOP */
+
+      function animate() {
+        requestAnimationFrame(animate);
+        controls.update();
+        renderer.render(scene, camera);
+
+        updateCameraBeam();
+      }
+
+      animate();
+
+      /* INIT */
+
+      loadRoom("living1");
+
+      window.addEventListener("resize", () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+    </script>
+  </body>
+</html>
